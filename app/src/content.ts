@@ -216,9 +216,9 @@ export const steps = {
   ],
 }
 
-export const metrics: { value: number; label: string; suffix?: string }[] = [
+export const metrics: { value: number; label: string; suffix?: string; note?: string }[] = [
   { value: 8, label: 'Proyek open source' },
-  { value: 1650, suffix: '+', label: 'Titik pengisian di EV Maps' },
+  { value: 1650, suffix: '+', label: 'Titik pengisian di EV Maps', note: 'Data OpenStreetMap dan Open Charge Map' },
   { value: 0, label: 'Akun yang dibutuhkan' },
   { value: 0, label: 'Iklan di dalam aplikasi' },
 ]

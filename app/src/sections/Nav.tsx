@@ -42,7 +42,7 @@ export function Nav() {
         transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
         className={cx(
           'relative flex h-14 w-full max-w-[1120px] items-center justify-between rounded-control-lg px-3 pl-4 transition-[background-color,box-shadow] duration-300',
-          scrolled || open ? 'depth bg-bg/70 shadow-[0_10px_40px_-20px_rgb(0_0_0/0.8)] backdrop-blur-xl' : 'bg-transparent',
+          scrolled || open ? 'depth bg-bg/70 backdrop-blur-xl' : 'bg-transparent',
         )}
       >
         <Logo />
@@ -51,7 +51,7 @@ export function Nav() {
             <li key={link.label}>
               <a
                 href={link.href}
-                className="inline-flex h-9 items-center rounded-[12px] px-3 text-[14px] text-muted transition-colors hover:bg-white/[0.06] hover:text-fg"
+                className="inline-flex h-11 items-center rounded-control px-3 text-[14px] text-muted transition-colors hover:bg-white/[0.06] hover:text-fg"
               >
                 {link.label}
               </a>
@@ -59,10 +59,10 @@ export function Nav() {
           ))}
         </ul>
         <div className="hidden items-center gap-2 md:flex">
-          <Button variant="ghost" href={nav.signIn.href} target="_blank" rel="noreferrer" className="h-9 px-3 text-[14px]">
+          <Button variant="ghost" href={nav.signIn.href} target="_blank" rel="noreferrer" className="px-3 text-[14px]">
             {nav.signIn.label}
           </Button>
-          <Button href={nav.cta.href} className="h-9 rounded-[12px] px-4 text-[14px]">
+          <Button href={nav.cta.href} className="px-4 text-[14px]">
             {nav.cta.label}
           </Button>
         </div>
@@ -72,7 +72,7 @@ export function Nav() {
           aria-expanded={open}
           aria-controls="menu-mobile"
           onClick={() => setOpen((v) => !v)}
-          className="grid size-11 place-items-center rounded-[12px] text-fg transition-colors hover:bg-white/[0.06] md:hidden"
+          className="grid size-11 place-items-center rounded-control text-fg transition-colors hover:bg-white/[0.06] md:hidden"
         >
           {open ? <X className="size-5" /> : <Menu className="size-5" />}
         </button>
@@ -87,7 +87,7 @@ export function Nav() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.25 }}
-            className="depth absolute inset-x-4 top-[76px] rounded-card bg-surface p-3 shadow-glow md:hidden"
+            className="depth absolute inset-x-4 top-[76px] rounded-card bg-surface p-3 md:hidden"
           >
             <ul className="flex flex-col">
               {nav.links.map((link) => (

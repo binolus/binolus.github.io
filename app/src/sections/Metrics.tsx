@@ -35,7 +35,10 @@ export function Metrics() {
           {metrics.map((m, i) => (
             <Reveal key={m.label} delay={i * 0.06}>
               <div className={cx('flex flex-col gap-1.5 md:px-8', i > 0 && 'md:border-l md:border-line', i === 0 && 'md:pl-0')}>
-                <dt className="order-2 text-[14px] text-muted">{m.label}</dt>
+                <dt className="order-2 text-[14px] text-muted">
+                  {m.label}
+                  {m.note && <span className="mt-1 block text-[12px] text-faint">{m.note}</span>}
+                </dt>
                 <dd className="order-1 text-[36px] font-semibold leading-none tracking-[-0.03em] sm:text-[42px]">
                   <CountUp value={m.value} suffix={m.suffix} />
                 </dd>

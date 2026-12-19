@@ -1,5 +1,5 @@
 import { motion } from 'motion/react'
-import { ArrowRight, Sparkles } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 
 import { Button } from '../components/Button'
 import { Container } from '../components/Container'
@@ -12,11 +12,11 @@ export function Hero() {
   const [line1, line2] = hero.title
   return (
     <section className="relative overflow-hidden pt-32 pb-10 sm:pt-40">
+      {/* One ember wash at the top, the only glow outside the two screenshot frames. */}
       <div
         aria-hidden
         className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[680px] bg-[radial-gradient(55%_45%_at_22%_0%,rgb(255_122_69/0.16),transparent)]"
       />
-      <div aria-hidden className="grid-lines absolute inset-x-0 top-0 h-[620px]" />
 
       <Container className="relative">
         <div className="max-w-[900px]">
@@ -27,18 +27,16 @@ export function Hero() {
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease }}
-            className="depth relative inline-flex h-9 items-center gap-2 rounded-[12px] bg-white/[0.04] pl-2.5 pr-3 text-[13px] text-muted transition-colors hover:text-fg"
+            className="inline-flex min-h-11 items-center text-[14px] font-medium text-muted underline-offset-4 transition-colors hover:text-fg hover:underline"
           >
-            <Sparkles className="size-3.5 text-accent" />
             {hero.badge}
-            <ArrowRight className="size-3.5" />
           </motion.a>
 
           <motion.h1
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.1, ease }}
-            className="mt-6 text-balance text-[42px] font-semibold leading-[1.04] tracking-[-0.035em] sm:text-[62px] sm:leading-[1.02] lg:text-[70px]"
+            className="mt-4 text-balance text-[42px] font-semibold leading-[1.04] tracking-[-0.035em] sm:text-[62px] sm:leading-[1.02] lg:text-[70px]"
           >
             {line1}
             <br className="hidden sm:block" />{' '}

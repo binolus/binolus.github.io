@@ -12,8 +12,8 @@ export function Steps() {
           {steps.items.map((step, i) => (
             <li key={step.title} className="border-t border-line-strong pt-5">
               <Reveal delay={i * 0.08}>
-                <span className="text-[13px] font-medium tabular-nums text-accent">0{i + 1}</span>
-                <h3 className="mt-2 text-[18px] font-semibold tracking-tight">{step.title}</h3>
+
+                <h3 className="text-[18px] font-semibold tracking-tight">{step.title}</h3>
                 <p className="mt-2 max-w-sm text-[15px] leading-relaxed text-muted">{step.description}</p>
               </Reveal>
             </li>

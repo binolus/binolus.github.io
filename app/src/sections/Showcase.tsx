@@ -1,5 +1,4 @@
 import { AnimatePresence, motion } from 'motion/react'
-import { ArrowUpRight } from 'lucide-react'
 import { useState, type KeyboardEvent } from 'react'
 
 import { Container } from '../components/Container'
@@ -80,7 +79,6 @@ export function Showcase() {
               className="mt-4 inline-flex min-h-11 items-center gap-1.5 px-5 text-[14px] font-medium text-fg transition-colors hover:text-accent"
             >
               Buka situs {current.title}
-              <ArrowUpRight className="size-4 text-faint" />
             </a>
           </Reveal>
 
@@ -108,7 +106,7 @@ export function Showcase() {
                       {current.images.map((image) => (
                         <div
                           key={image.src}
-                          className="depth relative aspect-[9/19] h-full max-h-full min-h-0 overflow-hidden rounded-[18px] bg-bg/60 p-1.5 sm:rounded-[24px] sm:p-2"
+                          className="depth relative aspect-[9/19] h-full max-h-full min-h-0 overflow-hidden rounded-card-sm bg-bg/60 p-1.5 sm:rounded-card sm:p-2"
                         >
                           <img
                             src={image.src}
@@ -117,7 +115,7 @@ export function Showcase() {
                             height={image.height}
                             loading="lazy"
                             decoding="async"
-                            className="size-full rounded-[12px] object-cover sm:rounded-[16px]"
+                            className="size-full rounded-control object-cover sm:rounded-control-lg"
                           />
                         </div>
                       ))}
@@ -131,7 +129,7 @@ export function Showcase() {
                         height={current.images[0].height}
                         loading="lazy"
                         decoding="async"
-                        className="depth relative max-h-full w-full rounded-[12px] object-contain"
+                        className="depth relative max-h-full w-full rounded-control object-contain"
                       />
                     </div>
                   )}

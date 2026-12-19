@@ -15,7 +15,7 @@ export function Faq() {
       <Container className="max-w-[760px]">
         <SectionHeading title={faq.title} />
         <Reveal className="mt-12">
-          <ul className="depth relative divide-y divide-line rounded-card bg-surface shadow-glow">
+          <ul className="depth relative divide-y divide-line rounded-card bg-surface">
             {faq.items.map((item, i) => {
               const isOpen = open === i
               return (
@@ -26,12 +26,12 @@ export function Faq() {
                     aria-expanded={isOpen}
                     aria-controls={`faq-a-${i}`}
                     onClick={() => setOpen(isOpen ? null : i)}
-                    className="flex w-full items-center justify-between gap-6 px-6 py-5 text-left"
+                    className="flex min-h-11 w-full items-center justify-between gap-6 px-6 py-5 text-left"
                   >
                     <span className="text-[16px] font-medium">{item.q}</span>
                     <span
                       className={cx(
-                        'depth relative grid size-7 shrink-0 place-items-center rounded-[9px] text-muted transition-transform duration-300',
+                        'depth relative grid size-8 shrink-0 place-items-center rounded-chip text-muted transition-transform duration-300',
                         isOpen && 'rotate-45 text-fg',
                       )}
                     >

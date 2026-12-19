@@ -6,7 +6,7 @@ export function LogoMark({ className }: { className?: string }) {
     <span
       aria-hidden
       className={cx(
-        'depth relative grid size-8 shrink-0 place-items-center rounded-[11px] bg-gradient-to-br from-surface-2 to-raised',
+        'depth relative grid size-8 shrink-0 place-items-center rounded-chip bg-gradient-to-br from-surface-2 to-raised',
         className,
       )}
     >
@@ -28,8 +28,8 @@ export function Logo({ className }: { className?: string }) {
   return (
     <a
       href="/"
-      aria-label={`${brand.name} — beranda`}
-      className={cx('inline-flex items-center gap-2.5 text-[15px] font-semibold tracking-tight text-fg', className)}
+      aria-label={`${brand.name} · beranda`}
+      className={cx('inline-flex min-h-11 items-center gap-2.5 text-[15px] font-semibold tracking-tight text-fg', className)}
     >
       <LogoMark />
       {brand.name}

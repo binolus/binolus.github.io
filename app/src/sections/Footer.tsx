@@ -22,14 +22,14 @@ export function Footer() {
           {footer.columns.map((col) => (
             <div key={col.title}>
               <p className="text-[13px] font-medium text-fg">{col.title}</p>
-              <ul className="mt-4 flex flex-col gap-2.5">
+              <ul className="mt-2 flex flex-col">
                 {col.links.map((link) => (
                   <li key={link.label}>
                     <a
                       href={link.href}
                       target={link.href.startsWith('#') ? undefined : '_blank'}
                       rel={link.href.startsWith('#') ? undefined : 'noreferrer'}
-                      className="text-[14px] text-muted transition-colors hover:text-fg"
+                      className="inline-flex min-h-11 items-center text-[14px] text-muted transition-colors hover:text-fg"
                     >
                       {link.label}
                     </a>
@@ -49,7 +49,7 @@ export function Footer() {
                 target="_blank"
                 rel="noreferrer"
                 aria-label={s.label}
-                className="grid size-9 place-items-center rounded-[11px] text-muted transition-colors hover:bg-white/[0.06] hover:text-fg"
+                className="grid size-11 place-items-center rounded-control text-muted transition-colors hover:bg-white/[0.06] hover:text-fg"
               >
                 <svg viewBox="0 0 24 24" className="size-4" fill="currentColor" aria-hidden>
                   <path d={s.path} />

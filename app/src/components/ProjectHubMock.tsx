@@ -17,7 +17,7 @@ export function ProjectHubMock() {
           <span className="round size-2.5 bg-white/[0.14]" />
           <span className="round size-2.5 bg-white/[0.14]" />
         </div>
-        <div className="depth relative mx-auto flex h-7 w-full max-w-[320px] items-center justify-center gap-2 rounded-[10px] bg-bg/60 px-3 text-[11px] text-muted">
+        <div className="depth relative mx-auto flex h-7 w-full max-w-[320px] items-center justify-center gap-2 rounded-chip bg-bg/60 px-3 text-[11px] text-muted">
           <span className="round size-1.5 bg-accent-2" />
           binolus.loc.cc
         </div>
@@ -32,7 +32,7 @@ export function ProjectHubMock() {
           </div>
           <div className="hidden items-center gap-1.5 sm:flex">
             {notes.map((note) => (
-              <span key={note} className="rounded-[8px] bg-white/[0.05] px-2 py-1 text-[10px] text-muted">
+              <span key={note} className="rounded-chip bg-white/[0.05] px-2 py-1 text-[10px] text-muted">
                 {note}
               </span>
             ))}
@@ -49,12 +49,12 @@ export function ProjectHubMock() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.6 + i * 0.08, duration: 0.5 }}
                 className={cx(
-                  'depth relative flex min-h-0 flex-col justify-between rounded-[16px] bg-white/[0.025] p-3 sm:p-3.5',
+                  'depth relative flex min-h-0 flex-col justify-between rounded-control-lg bg-white/[0.025] p-3 sm:p-3.5',
                   i === 0 && '[--depth-edge:rgb(255_236_224/0.22)]',
                 )}
               >
                 <span
-                  className="grid size-8 place-items-center rounded-[10px]"
+                  className="grid size-8 place-items-center rounded-chip"
                   style={{
                     color: `hsl(${project.hue} 85% 74%)`,
                     background: `linear-gradient(180deg, hsl(${project.hue} 70% 55% / 0.24), hsl(${project.hue} 70% 40% / 0.08))`,

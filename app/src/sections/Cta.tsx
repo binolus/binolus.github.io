@@ -1,4 +1,4 @@
-import { ArrowRight, Globe } from 'lucide-react'
+import { Globe } from 'lucide-react'
 
 import { Button } from '../components/Button'
 import { Container } from '../components/Container'
@@ -24,7 +24,6 @@ export function Cta() {
               </Button>
               <Button size="lg" variant="secondary" href={cta.secondary.href}>
                 {cta.secondary.label}
-                <ArrowRight />
               </Button>
             </div>
           </div>
