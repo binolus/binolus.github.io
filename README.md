@@ -1,6 +1,6 @@
 # binolus.loc.cc
 
-Landing page proyek open source binolus (Catat Sehat, EV Speed, EV Maps, Midea AC Monitor, Yahya Drive, PocketTube, MediaServiceCore, SharedModules).
+Landing page proyek open source binolus (Catat Sehat, EV Speed, EV Maps, Real-link, Midea AC Monitor, Yahya Drive, PocketTube, Bino Morphe Patch, MediaServiceCore, SharedModules).
 
 Dibangun dengan Vite + React + Tailwind. Source ada di folder `app/`.
 

@@ -44,7 +44,7 @@ export type Project = {
 
 export const projects = {
   eyebrow: 'Proyek',
-  title: 'Delapan proyek, satu prinsip: berguna tanpa ribet',
+  title: 'Sepuluh proyek, satu prinsip: berguna tanpa ribet',
   description: 'Aplikasi yang aku pakai sendiri, lalu aku buka kodenya. Pilih yang sesuai kebutuhanmu.',
   items: [
     {
@@ -88,6 +88,19 @@ export const projects = {
       repo: 'https://github.com/binolus/ev-maps',
     },
     {
+      key: 'real-link',
+      name: 'Real-link',
+      tagline: 'Aplikasi pendamping Realme Watch 5 dengan sinkron Health Connect.',
+      description:
+        'Kotlin + Jetpack Compose. Baca data BLE VeryFit langsung tanpa cloud, simpan riwayat 30 hari, lihat grafik tren 7 hari, dan sinkronkan langkah, detak jantung, SpO2, tidur, serta workout ke Google Health Connect.',
+      category: 'Wearable',
+      platform: 'Android',
+      tags: ['Android', 'Kotlin', 'Health Connect'],
+      hue: 330,
+      repo: 'https://github.com/binolus/Real-link',
+      download: 'https://github.com/binolus/Real-link/releases/latest',
+    },
+    {
       key: 'midea-ac-monitor',
       name: 'Midea AC Monitor',
       tagline: 'Monitor dan kendali AC Midea lewat LAN lokal.',
@@ -125,6 +138,19 @@ export const projects = {
       hue: 0,
       repo: 'https://github.com/binolus/PocketTube',
       download: 'https://github.com/binolus/PocketTube/releases/latest',
+    },
+    {
+      key: 'bino-morphe-patch',
+      name: 'Bino Morphe Patch',
+      tagline: 'Kumpulan patch Morphe untuk aplikasi Android.',
+      description:
+        'Satu repo untuk semua patch Morphe buatan binolus. Hapus paywall dan iklan, buka fitur premium, dan login Google lewat MicroG-RE pada aplikasi yang didukung.',
+      category: 'Patch',
+      platform: 'Android · Morphe',
+      tags: ['Android', 'Morphe', 'Kotlin'],
+      hue: 45,
+      repo: 'https://github.com/binolus/bino-morphe-patch',
+      download: 'https://github.com/binolus/bino-morphe-patch/releases/latest',
     },
     {
       key: 'media-service-core',
@@ -217,7 +243,7 @@ export const steps = {
 }
 
 export const metrics: { value: number; label: string; suffix?: string; note?: string }[] = [
-  { value: 8, label: 'Proyek open source' },
+  { value: 10, label: 'Proyek open source' },
   { value: 1650, suffix: '+', label: 'Titik pengisian di EV Maps', note: 'Data OpenStreetMap dan Open Charge Map' },
   { value: 0, label: 'Akun yang dibutuhkan' },
   { value: 0, label: 'Iklan di dalam aplikasi' },
@@ -269,9 +295,11 @@ export const footer = {
         { label: 'Catat Sehat', href: 'https://binolus.github.io/catat-sehat/' },
         { label: 'EV Speed', href: 'https://binolus.github.io/ev-speed/' },
         { label: 'EV Maps', href: 'https://github.com/binolus/ev-maps' },
+        { label: 'Real-link', href: 'https://github.com/binolus/Real-link' },
         { label: 'Midea AC Monitor', href: 'https://github.com/binolus/Midea-AC-monitor' },
         { label: 'Yahya Drive', href: 'https://binolus.github.io/yahya-drive/' },
         { label: 'PocketTube', href: 'https://github.com/binolus/PocketTube' },
+        { label: 'Bino Morphe Patch', href: 'https://github.com/binolus/bino-morphe-patch' },
       ],
     },
     {

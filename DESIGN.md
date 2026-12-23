@@ -30,7 +30,7 @@ Dial: **ENERGY 1 / RHYTHM 2 / MOTION 2**.
 - Teks: `#f3ede8` (utama), `#a89e97` (sekunder), `#8c827b` (catatan). Ketiganya
   lulus WCAG AA di semua permukaan yang dipakai.
 - Warna per proyek (`hue` di `content.ts`) hanya muncul di ikon proyek, supaya
-  delapan proyek gampang dibedakan. Bukan bagian palet halaman.
+  sepuluh proyek gampang dibedakan. Bukan bagian palet halaman.
 
 ## Tipografi
 
