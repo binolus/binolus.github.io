@@ -5,37 +5,283 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#07080a" />
-    <title>binolus · aplikasi open source yang simpel dan privat</title>
+    <title>binolus · Aplikasi Open Source Offline-First Android, Windows &amp; OpenWrt</title>
     <meta
       name="description"
-      content="Kumpulan proyek open source buatan binolus: Bino Morphe Patch, LibreCAN, Catat Sehat, EV Speed, Yahya Drive, Midea AC Monitor, dan PocketTube. Offline-first, tanpa akun, tanpa iklan."
+      content="Proyek open source binolus: LibreCAN, Bino Morphe Patch, Catat Sehat, EV Speed, Yahya Drive, Midea AC Monitor &amp; PocketTube. Offline, tanpa akun, tanpa iklan."
     />
+    <meta
+      name="keywords"
+      content="binolus, binolus.loc.cc, aplikasi open source Indonesia, LibreCAN, Bino Morphe Patch, Catat Sehat, EV Speed, Yahya Drive, Midea AC Monitor, PocketTube, aplikasi offline Android, tanpa iklan"
+    />
+    <meta name="author" content="binolus" />
+    <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://binolus.loc.cc/" />
+
+    <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="binolus" />
     <meta property="og:locale" content="id_ID" />
     <meta property="og:url" content="https://binolus.loc.cc/" />
-    <meta property="og:title" content="binolus · aplikasi open source yang simpel dan privat" />
+    <meta property="og:title" content="binolus · Aplikasi Open Source Offline-First Android, Windows &amp; OpenWrt" />
     <meta
       property="og:description"
-      content="Utilitas Android, Windows, dan router lokal yang jalan offline, tanpa akun, dan tanpa iklan. Semua kodenya terbuka di GitHub."
+      content="Proyek open source binolus: LibreCAN, Bino Morphe Patch, Catat Sehat, EV Speed, Yahya Drive, Midea AC Monitor &amp; PocketTube. Offline, tanpa akun, tanpa iklan."
     />
     <meta property="og:image" content="https://binolus.loc.cc/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="binolus, aplikasi open source yang simpel dan privat" />
+    <meta property="og:image:alt" content="binolus.loc.cc, portal aplikasi open source offline-first buatan binolus" />
+
+    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="binolus · aplikasi open source yang simpel dan privat" />
+    <meta name="twitter:title" content="binolus · Aplikasi Open Source Offline-First Android, Windows &amp; OpenWrt" />
     <meta
       name="twitter:description"
-      content="Utilitas Android, Windows, dan router lokal yang jalan offline, tanpa akun, dan tanpa iklan. Semua kodenya terbuka di GitHub."
+      content="Proyek open source binolus: LibreCAN, Bino Morphe Patch, Catat Sehat, EV Speed, Yahya Drive, Midea AC Monitor &amp; PocketTube. Offline, tanpa akun, tanpa iklan."
     />
     <meta name="twitter:image" content="https://binolus.loc.cc/og-image.jpg" />
+    <meta name="twitter:image:alt" content="binolus.loc.cc, portal aplikasi open source offline-first buatan binolus" />
+
     <link rel="preload" href="/fonts/google-sans-var.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://binolus.loc.cc/#website",
+            "url": "https://binolus.loc.cc/",
+            "name": "binolus",
+            "description": "Portal resmi proyek open source offline-first buatan binolus untuk Android, Windows, dan OpenWrt.",
+            "inLanguage": "id-ID",
+            "publisher": { "@id": "https://binolus.loc.cc/#author" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://binolus.loc.cc/#author",
+            "name": "binolus",
+            "url": "https://binolus.loc.cc/",
+            "sameAs": ["https://github.com/binolus"]
+          },
+          {
+            "@type": "CollectionPage",
+            "@id": "https://binolus.loc.cc/#webpage",
+            "url": "https://binolus.loc.cc/",
+            "name": "binolus · Aplikasi Open Source Offline-First Android, Windows & OpenWrt",
+            "description": "Proyek open source binolus: LibreCAN, Bino Morphe Patch, Catat Sehat, EV Speed, Yahya Drive, Midea AC Monitor & PocketTube. Offline, tanpa akun, tanpa iklan.",
+            "inLanguage": "id-ID",
+            "isPartOf": { "@id": "https://binolus.loc.cc/#website" },
+            "about": { "@id": "https://binolus.loc.cc/#projects" },
+            "mainEntity": { "@id": "https://binolus.loc.cc/#projects" }
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://binolus.loc.cc/#projects",
+            "name": "Daftar Proyek Open Source binolus",
+            "numberOfItems": 7,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "Bino Morphe Patch",
+                  "operatingSystem": "Android",
+                  "applicationCategory": "UtilitiesApplication",
+                  "description": "Kumpulan patch Morphe untuk aplikasi Android: hapus paywall dan iklan, buka fitur premium, dan dukungan login Google lewat MicroG-RE.",
+                  "url": "https://github.com/binolus/bino-morphe-patch",
+                  "codeRepository": "https://github.com/binolus/bino-morphe-patch",
+                  "downloadUrl": "https://github.com/binolus/bino-morphe-patch/releases/latest",
+                  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "IDR" },
+                  "author": { "@id": "https://binolus.loc.cc/#author" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "LibreCAN",
+                  "operatingSystem": "Android 8.0+",
+                  "applicationCategory": "UtilitiesApplication",
+                  "softwareVersion": "2.3",
+                  "fileSize": "1.30MB",
+                  "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+                  "description": "Kontroler BLE Android open source 1,30 MB untuk charger EV Huawei R4850G2, R4875G1, CAN-Control, dan HW Smart Charger (hwcdq). 100% BLE lokal tanpa telemetri cloud dan riwayat SQLite.",
+                  "url": "https://binolus.loc.cc/LibreCAN/",
+                  "codeRepository": "https://github.com/binolus/LibreCAN",
+                  "downloadUrl": "https://github.com/binolus/LibreCAN/releases/latest",
+                  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "IDR" },
+                  "author": { "@id": "https://binolus.loc.cc/#author" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "Catat Sehat",
+                  "operatingSystem": "Android",
+                  "applicationCategory": "HealthApplication",
+                  "description": "Aplikasi pencatatan kesehatan pribadi 100% offline untuk memantau tekanan darah, gula darah, kolesterol, pengingat obat, ekspor PDF dokter, dan backup terenkripsi.",
+                  "url": "https://binolus.github.io/catat-sehat/",
+                  "codeRepository": "https://github.com/binolus/catat-sehat",
+                  "downloadUrl": "https://github.com/binolus/catat-sehat/releases/latest",
+                  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "IDR" },
+                  "author": { "@id": "https://binolus.loc.cc/#author" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "EV Speed",
+                  "operatingSystem": "Android",
+                  "applicationCategory": "UtilitiesApplication",
+                  "description": "Speedometer GPS HUD dan buku servis motor listrik untuk mencatat rute, konsumsi Wh/km, biaya pengisian, jadwal servis, peta, dan ekspor GPX.",
+                  "url": "https://binolus.github.io/ev-speed/",
+                  "codeRepository": "https://github.com/binolus/ev-speed",
+                  "downloadUrl": "https://github.com/binolus/ev-speed/releases/latest",
+                  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "IDR" },
+                  "author": { "@id": "https://binolus.loc.cc/#author" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "Yahya Drive",
+                  "operatingSystem": "Windows",
+                  "applicationCategory": "UtilitiesApplication",
+                  "description": "Cloud drive portabel berbasis akun Telegram di File Explorer Windows dalam satu file EXE tanpa installer dengan pembaruan dari GitHub Releases.",
+                  "url": "https://binolus.github.io/yahya-drive/",
+                  "codeRepository": "https://github.com/binolus/yahya-drive",
+                  "downloadUrl": "https://github.com/binolus/yahya-drive/releases/latest",
+                  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "IDR" },
+                  "author": { "@id": "https://binolus.loc.cc/#author" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "Midea AC Monitor",
+                  "operatingSystem": "OpenWrt, Linux",
+                  "applicationCategory": "UtilitiesApplication",
+                  "description": "Biner Go statis untuk memantau daya listrik, suhu, dan kendali AC Midea lewat LAN lokal dan PWA tanpa cloud.",
+                  "url": "https://github.com/binolus/Midea-AC-monitor",
+                  "codeRepository": "https://github.com/binolus/Midea-AC-monitor",
+                  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "IDR" },
+                  "author": { "@id": "https://binolus.loc.cc/#author" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "PocketTube",
+                  "operatingSystem": "Android",
+                  "applicationCategory": "MultimediaApplication",
+                  "description": "Klien YouTube layar sentuh Android berbasis SmartTube dengan putar latar belakang, Picture-in-Picture, SponsorBlock, DeArrow, dan unduh offline.",
+                  "url": "https://github.com/binolus/PocketTube",
+                  "codeRepository": "https://github.com/binolus/PocketTube",
+                  "downloadUrl": "https://github.com/binolus/PocketTube/releases/latest",
+                  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "IDR" },
+                  "author": { "@id": "https://binolus.loc.cc/#author" }
+                }
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://binolus.loc.cc/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Apakah semua proyek gratis?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Ya. Semua proyek gratis dan open source. Tidak ada langganan atau fitur berbayar."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Apakah aku harus membuat akun?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Tidak. Catat Sehat, EV Speed, LibreCAN, Bino Morphe Patch, Midea AC Monitor, dan PocketTube tidak meminta akun. Yahya Drive memakai akun Telegram milikmu sendiri."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Di mana data aku disimpan?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Di perangkatmu sendiri. Catat Sehat, EV Speed, dan LibreCAN menyimpan riwayat secara lokal (termasuk SQLite di perangkat). Midea AC Monitor berjalan di router di jaringan lokalmu."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Charger apa saja yang didukung LibreCAN?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "LibreCAN mendukung charger EV Huawei R4850G2 dan R4875G1 melalui modul CAN-Control (CAN_/CEV_/ODM_) serta HW Smart Charger (HWCDQBLE_NIUB / hwcdq) lewat koneksi BLE lokal."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Apakah aplikasi Android tersedia di Play Store?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Belum. APK bisa diunduh langsung dari halaman GitHub Releases tiap proyek. Izinkan instalasi dari sumber tidak dikenal saat memasangnya."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Bisa dipakai di iPhone?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Belum. Saat ini aplikasi mobile dibuat untuk Android, Yahya Drive untuk Windows, dan Midea AC Monitor untuk OpenWrt atau Linux."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <main style="max-width:800px;margin:2rem auto;padding:0 1.25rem;font-family:system-ui,sans-serif;color:#f4f4f6">
+        <h1>binolus · Aplikasi Open Source Offline-First</h1>
+        <p>
+          Kumpulan utilitas Android, Windows, dan OpenWrt buatan binolus yang berjalan offline, tanpa akun, dan tanpa
+          iklan. Semua kode sumber tersedia di <a href="https://github.com/binolus" style="color:#57c1ff">GitHub binolus</a>.
+        </p>
+        <h2>Proyek Utama</h2>
+        <ul>
+          <li><a href="https://github.com/binolus/bino-morphe-patch" style="color:#57c1ff">Bino Morphe Patch</a> (Android · Morphe): Kumpulan patch Morphe untuk aplikasi Android.</li>
+          <li><a href="https://binolus.loc.cc/LibreCAN/" style="color:#57c1ff">LibreCAN</a> (Android 8.0+ · BLE): Kontroler BLE open source 1,30 MB untuk charger EV Huawei R4850G2 dan R4875G1.</li>
+          <li><a href="https://binolus.github.io/catat-sehat/" style="color:#57c1ff">Catat Sehat</a> (Android · Flutter): Pencatatan kesehatan pribadi 100% offline dengan ekspor PDF.</li>
+          <li><a href="https://binolus.github.io/ev-speed/" style="color:#57c1ff">EV Speed</a> (Android · Kotlin): Speedometer GPS HUD dan buku servis motor listrik.</li>
+          <li><a href="https://binolus.github.io/yahya-drive/" style="color:#57c1ff">Yahya Drive</a> (Windows · Dart): Telegram sebagai cloud drive portabel di File Explorer Windows.</li>
+        </ul>
+        <h2>Proyek Lainnya</h2>
+        <ul>
+          <li><a href="https://github.com/binolus/Midea-AC-monitor" style="color:#57c1ff">Midea AC Monitor</a> (OpenWrt · Linux · Go): Monitor daya dan kendali AC Midea lewat LAN lokal.</li>
+          <li><a href="https://github.com/binolus/PocketTube" style="color:#57c1ff">PocketTube</a> (Android · Java): Klien YouTube layar sentuh dengan SponsorBlock dan unduh offline.</li>
+        </ul>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

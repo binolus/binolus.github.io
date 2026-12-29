@@ -3,12 +3,27 @@
   <url>
     <loc>https://binolus.loc.cc/</loc>
     <lastmod>2026-12-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <image:image><image:loc>https://binolus.loc.cc/og-image.jpg</image:loc></image:image>
-    <image:image><image:loc>https://binolus.loc.cc/shots/librecan-1.png</image:loc></image:image>
-    <image:image><image:loc>https://binolus.loc.cc/shots/catat-sehat-1.webp</image:loc></image:image>
-    <image:image><image:loc>https://binolus.loc.cc/shots/ev-speed-1.webp</image:loc></image:image>
-    <image:image><image:loc>https://binolus.loc.cc/shots/yahya-drive-1.webp</image:loc></image:image>
+    <image:image>
+      <image:loc>https://binolus.loc.cc/og-image.jpg</image:loc>
+      <image:title>binolus · Portal Aplikasi Open Source Offline-First</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://binolus.loc.cc/shots/librecan-1.png</image:loc>
+      <image:title>LibreCAN · Monitor dan Proteksi Charger EV Huawei</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://binolus.loc.cc/shots/catat-sehat-1.webp</image:loc>
+      <image:title>Catat Sehat · Dasbor Pencatatan Kesehatan Offline</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://binolus.loc.cc/shots/ev-speed-1.webp</image:loc>
+      <image:title>EV Speed · Cockpit Speedometer GPS Motor Listrik</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://binolus.loc.cc/shots/yahya-drive-1.webp</image:loc>
+      <image:title>Yahya Drive · Telegram Cloud Drive Portabel di Windows</image:title>
+    </image:image>
   </url>
 </urlset>
