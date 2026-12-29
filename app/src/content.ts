@@ -68,6 +68,7 @@ export const projects = {
       featured: true,
       badge: 'Utama',
       repo: 'https://github.com/binolus/bino-morphe-patch',
+      site: 'https://binolus.loc.cc/bino-morphe-patch/',
       download: 'https://github.com/binolus/bino-morphe-patch/releases/latest',
     },
     {
@@ -101,7 +102,7 @@ export const projects = {
       featured: true,
       badge: 'Utama',
       repo: 'https://github.com/binolus/catat-sehat',
-      site: 'https://binolus.github.io/catat-sehat/',
+      site: 'https://binolus.loc.cc/catat-sehat/',
       download: 'https://github.com/binolus/catat-sehat/releases/latest',
     },
     {
@@ -118,7 +119,7 @@ export const projects = {
       featured: true,
       badge: 'Utama',
       repo: 'https://github.com/binolus/ev-speed',
-      site: 'https://binolus.github.io/ev-speed/',
+      site: 'https://binolus.loc.cc/ev-speed/',
       download: 'https://github.com/binolus/ev-speed/releases/latest',
     },
     {
@@ -135,7 +136,7 @@ export const projects = {
       featured: true,
       badge: 'Utama',
       repo: 'https://github.com/binolus/yahya-drive',
-      site: 'https://binolus.github.io/yahya-drive/',
+      site: 'https://binolus.loc.cc/yahya-drive/',
       download: 'https://github.com/binolus/yahya-drive/releases/latest',
     },
     {
@@ -151,6 +152,8 @@ export const projects = {
       accent: 'blue',
       featured: false,
       repo: 'https://github.com/binolus/Midea-AC-monitor',
+      site: 'https://binolus.loc.cc/Midea-AC-monitor/',
+      download: 'https://github.com/binolus/Midea-AC-monitor/releases/latest',
     },
     {
       key: 'pockettube',
@@ -165,6 +168,7 @@ export const projects = {
       accent: 'red',
       featured: false,
       repo: 'https://github.com/binolus/PocketTube',
+      site: 'https://binolus.loc.cc/PocketTube/',
       download: 'https://github.com/binolus/PocketTube/releases/latest',
     },
   ] satisfies Project[],
@@ -197,7 +201,7 @@ export const showcase = {
       accent: 'green' as AccentTone,
       description:
         'Dasbor kesehatan, tren tekanan darah, dan setup awal. Semua data tersimpan lokal di perangkat.',
-      href: 'https://binolus.github.io/catat-sehat/',
+      href: 'https://binolus.loc.cc/catat-sehat/',
       layout: 'phone' as const,
       images: [
         { src: '/shots/catat-sehat-1.webp', alt: 'Beranda Catat Sehat', width: 720, height: 1348 },
@@ -211,7 +215,7 @@ export const showcase = {
       accent: 'blue' as AccentTone,
       description:
         'Cockpit speedometer, riwayat perjalanan, dan buku servis motor listrik dalam satu aplikasi.',
-      href: 'https://binolus.github.io/ev-speed/',
+      href: 'https://binolus.loc.cc/ev-speed/',
       layout: 'phone' as const,
       images: [
         { src: '/shots/ev-speed-1.webp', alt: 'Cockpit EV Speed', width: 540, height: 1188 },
@@ -225,7 +229,7 @@ export const showcase = {
       accent: 'red' as AccentTone,
       description:
         'Drive Telegram di File Explorer Windows. Kelola file, atur preset tampilan, dan pasang huruf drive dalam sekali klik.',
-      href: 'https://binolus.github.io/yahya-drive/',
+      href: 'https://binolus.loc.cc/yahya-drive/',
       layout: 'desktop' as const,
       images: [
         { src: '/shots/yahya-drive-1.webp', alt: 'Yahya Drive di Windows', width: 1400, height: 875 },
@@ -334,18 +338,18 @@ export const footer = {
     {
       title: 'Proyek Utama',
       links: [
-        { label: 'Bino Morphe Patch', href: 'https://github.com/binolus/bino-morphe-patch' },
+        { label: 'Bino Morphe Patch', href: 'https://binolus.loc.cc/bino-morphe-patch/' },
         { label: 'LibreCAN', href: 'https://binolus.loc.cc/LibreCAN/' },
-        { label: 'Catat Sehat', href: 'https://binolus.github.io/catat-sehat/' },
-        { label: 'EV Speed', href: 'https://binolus.github.io/ev-speed/' },
-        { label: 'Yahya Drive', href: 'https://binolus.github.io/yahya-drive/' },
+        { label: 'Catat Sehat', href: 'https://binolus.loc.cc/catat-sehat/' },
+        { label: 'EV Speed', href: 'https://binolus.loc.cc/ev-speed/' },
+        { label: 'Yahya Drive', href: 'https://binolus.loc.cc/yahya-drive/' },
       ],
     },
     {
       title: 'Lainnya',
       links: [
-        { label: 'Midea AC Monitor', href: 'https://github.com/binolus/Midea-AC-monitor' },
-        { label: 'PocketTube', href: 'https://github.com/binolus/PocketTube' },
+        { label: 'Midea AC Monitor', href: 'https://binolus.loc.cc/Midea-AC-monitor/' },
+        { label: 'PocketTube', href: 'https://binolus.loc.cc/PocketTube/' },
         { label: 'GitHub binolus', href: 'https://github.com/binolus' },
         { label: 'Semua repo', href: 'https://github.com/binolus?tab=repositories' },
       ],

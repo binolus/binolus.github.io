@@ -150,7 +150,7 @@ function SecondaryProjectCard({ project, release }: { project: Project; release?
           )}
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           {project.download && (
             <a
               href={project.download}
@@ -161,6 +161,18 @@ function SecondaryProjectCard({ project, release }: { project: Project; release?
             >
               <Download className="size-3.5" />
               Unduh
+            </a>
+          )}
+          {project.site && (
+            <a
+              href={project.site}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Website ${project.name}`}
+              className="inline-flex h-11 items-center gap-1.5 rounded-md border border-line bg-transparent px-3.5 text-[13px] font-medium text-fg transition-colors hover:border-line-strong hover:bg-surface-card"
+            >
+              <Globe className="size-3.5 text-muted" />
+              Website
             </a>
           )}
           <a
