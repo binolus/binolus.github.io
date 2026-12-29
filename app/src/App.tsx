@@ -8,14 +8,12 @@ import { Nav } from './sections/Nav'
 import { Showcase } from './sections/Showcase'
 import { Steps } from './sections/Steps'
 
-// The page is a stack of independent sections. Remove or reorder freely;
-// copy for each lives in src/content.ts.
 export function App() {
   return (
     <>
       <a
         href="#konten"
-        className="sr-only z-[100] rounded-control bg-fg px-4 py-3 text-[14px] font-medium text-bg focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
+        className="sr-only z-[100] rounded-md bg-primary px-4 py-3 text-[14px] font-medium text-on-primary focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
       >
         Lewati ke konten
       </a>

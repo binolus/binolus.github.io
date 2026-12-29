@@ -1,17 +1,14 @@
-import { Boxes, Code, Gauge, HardDrive, HeartPulse, Map, Play, Puzzle, Snowflake, Watch, type LucideIcon } from 'lucide-react'
+import { Boxes, Gauge, HardDrive, HeartPulse, Play, Puzzle, Snowflake, Zap, type LucideIcon } from 'lucide-react'
 
-// One icon per project key; shared by the project grid and the hero mock.
+// Satu ikon per proyek; dipakai bersama oleh Hero Command Hub dan grid proyek.
 export const projectIcons: Record<string, LucideIcon> = {
+  'bino-morphe-patch': Puzzle,
+  librecan: Zap,
   'catat-sehat': HeartPulse,
   'ev-speed': Gauge,
-  'ev-maps': Map,
-  'real-link': Watch,
-  'bino-morphe-patch': Puzzle,
-  'midea-ac-monitor': Snowflake,
   'yahya-drive': HardDrive,
+  'midea-ac-monitor': Snowflake,
   pockettube: Play,
-  'media-service-core': Code,
-  'shared-modules': Boxes,
 }
 
 export const fallbackProjectIcon = Boxes

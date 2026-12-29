@@ -5,16 +5,18 @@ import { steps } from '../content'
 
 export function Steps() {
   return (
-    <section id="prinsip" className="scroll-mt-24 border-t border-line py-20 sm:py-28">
+    <section id="prinsip" className="scroll-mt-20 border-t border-line py-20 sm:py-24">
       <Container>
         <SectionHeading eyebrow={steps.eyebrow} title={steps.title} />
-        <ol className="mt-12 grid gap-x-8 gap-y-10 md:grid-cols-3">
+        <ol className="mt-10 grid grid-cols-1 gap-4 md:grid-cols-3">
           {steps.items.map((step, i) => (
-            <li key={step.title} className="border-t border-line-strong pt-5">
-              <Reveal delay={i * 0.08}>
-
-                <h3 className="text-[18px] font-semibold tracking-tight">{step.title}</h3>
-                <p className="mt-2 max-w-sm text-[15px] leading-relaxed text-muted">{step.description}</p>
+            <li key={step.title}>
+              <Reveal delay={i * 0.06} className="h-full">
+                <div className="flex h-full flex-col rounded-lg border border-line bg-surface p-6">
+                  <span className="font-mono text-[12px] text-faint">{step.code}</span>
+                  <h3 className="mt-3 text-[18px] font-medium tracking-tight text-fg">{step.title}</h3>
+                  <p className="mt-2 text-[14px] leading-relaxed text-muted">{step.description}</p>
+                </div>
               </Reveal>
             </li>
           ))}

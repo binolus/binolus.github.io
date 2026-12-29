@@ -1,5 +1,5 @@
-import { motion } from 'motion/react'
 import { ArrowRight } from 'lucide-react'
+import { motion, useReducedMotion } from 'motion/react'
 
 import { Button } from '../components/Button'
 import { Container } from '../components/Container'
@@ -10,80 +10,73 @@ const ease = [0.22, 1, 0.36, 1] as const
 
 export function Hero() {
   const [line1, line2] = hero.title
+  const reduced = useReducedMotion()
+
+  const enter = (delay: number, y = 14) =>
+    reduced
+      ? {}
+      : {
+          initial: { opacity: 0, y },
+          animate: { opacity: 1, y: 0 },
+          transition: { duration: 0.65, delay, ease },
+        }
+
   return (
-    <section className="relative overflow-hidden pt-32 pb-10 sm:pt-40">
-      {/* One ember wash at the top, the only glow outside the two screenshot frames. */}
-      <div
-        aria-hidden
-        className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[680px] bg-[radial-gradient(55%_45%_at_22%_0%,rgb(255_122_69/0.16),transparent)]"
-      />
+    <section className="relative overflow-hidden pb-16 pt-14 sm:pb-24 sm:pt-20">
+      {/* Raycast signature 3-stripe diagonal red wash — strictly once per page at top of Hero. */}
+      <div aria-hidden className="raycast-hero-stripes pointer-events-none absolute inset-x-0 top-0 -z-10 h-[520px]" />
 
       <Container className="relative">
-        <div className="max-w-[900px]">
+        <div className="max-w-[780px]">
           <motion.a
             href={hero.badgeHref}
             target="_blank"
-            rel="noreferrer"
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, ease }}
-            className="inline-flex min-h-11 items-center text-[14px] font-medium text-muted underline-offset-4 transition-colors hover:text-fg hover:underline"
+            rel="noopener noreferrer"
+            {...enter(0, 8)}
+            className="inline-flex min-h-11 items-center gap-2 text-[13px] font-medium text-muted transition-colors hover:text-fg"
           >
-            {hero.badge}
+            <span className="size-1.5 rounded-full bg-accent-red" aria-hidden />
+            <span>{hero.badge}</span>
           </motion.a>
 
           <motion.h1
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.1, ease }}
-            className="mt-4 text-balance text-[42px] font-semibold leading-[1.04] tracking-[-0.035em] sm:text-[62px] sm:leading-[1.02] lg:text-[70px]"
+            {...enter(0.08, 14)}
+            className="mt-2 text-balance text-[40px] font-semibold leading-[1.06] tracking-[-0.025em] text-fg sm:text-[56px] lg:text-[64px]"
           >
             {line1}
-            <br className="hidden sm:block" />{' '}
-            {line2.split(hero.highlight)[0]}
-            <span className="text-gradient">{hero.highlight}</span>
-            {line2.split(hero.highlight)[1]}
+            <br className="hidden sm:block" /> {line2}
           </motion.h1>
 
           <motion.p
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.2, ease }}
-            className="mt-6 max-w-xl text-pretty text-[17px] leading-relaxed text-muted sm:text-[19px]"
+            {...enter(0.16, 14)}
+            className="mt-5 max-w-xl text-pretty text-[16px] leading-relaxed text-body sm:text-[18px]"
           >
             {hero.description}
           </motion.p>
 
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.3, ease }}
-            className="mt-8 flex w-full flex-col gap-3 sm:w-auto sm:flex-row"
-          >
+          <motion.div {...enter(0.24, 14)} className="mt-7 flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
             <Button size="lg" href={hero.primary.href} className="w-full sm:w-auto">
               {hero.primary.label}
               <ArrowRight />
             </Button>
-            <Button size="lg" variant="secondary" href={hero.secondary.href} target="_blank" rel="noreferrer" className="w-full sm:w-auto">
+            <Button
+              size="lg"
+              variant="secondary"
+              href={hero.secondary.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full sm:w-auto"
+            >
               {hero.secondary.label}
             </Button>
           </motion.div>
-          <motion.p
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.8, delay: 0.5 }}
-            className="mt-4 text-[14px] text-faint"
-          >
+
+          <motion.p {...enter(0.32, 0)} className="mt-4 text-[13px] text-faint">
             {hero.footnote}
           </motion.p>
         </div>
 
-        <motion.div
-          initial={{ opacity: 0, y: 32 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1, delay: 0.35, ease }}
-          className="relative mt-14 sm:mt-16"
-        >
+        <motion.div {...enter(0.28, 22)} className="relative mt-12 sm:mt-14">
           <ProjectHubMock />
         </motion.div>
       </Container>

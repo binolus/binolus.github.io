@@ -12,9 +12,9 @@ const socials = [
 
 export function Footer() {
   return (
-    <footer className="pb-10 pt-20">
+    <footer className="border-t border-line bg-bg pb-12 pt-16">
       <Container>
-        <div className="grid gap-12 md:grid-cols-[1.4fr_repeat(3,1fr)]">
+        <div className="grid gap-10 md:grid-cols-[1.5fr_repeat(3,1fr)]">
           <div>
             <Logo />
             <p className="mt-4 max-w-xs text-[14px] leading-relaxed text-muted">{footer.blurb}</p>
@@ -28,7 +28,7 @@ export function Footer() {
                     <a
                       href={link.href}
                       target={link.href.startsWith('#') ? undefined : '_blank'}
-                      rel={link.href.startsWith('#') ? undefined : 'noreferrer'}
+                      rel={link.href.startsWith('#') ? undefined : 'noopener noreferrer'}
                       className="inline-flex min-h-11 items-center text-[14px] text-muted transition-colors hover:text-fg"
                     >
                       {link.label}
@@ -39,7 +39,8 @@ export function Footer() {
             </div>
           ))}
         </div>
-        <div className="mt-16 flex flex-col-reverse items-start justify-between gap-4 border-t border-line pt-6 sm:flex-row sm:items-center">
+
+        <div className="mt-14 flex flex-col-reverse items-start justify-between gap-4 border-t border-line pt-6 sm:flex-row sm:items-center">
           <p className="text-[13px] text-faint">{footer.legal}</p>
           <div className="flex items-center gap-1">
             {socials.map((s) => (
@@ -47,9 +48,9 @@ export function Footer() {
                 key={s.label}
                 href={s.href}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 aria-label={s.label}
-                className="grid size-11 place-items-center rounded-control text-muted transition-colors hover:bg-white/[0.06] hover:text-fg"
+                className="grid size-11 place-items-center rounded-md text-muted transition-colors hover:bg-surface-elevated hover:text-fg"
               >
                 <svg viewBox="0 0 24 24" className="size-4" fill="currentColor" aria-hidden>
                   <path d={s.path} />

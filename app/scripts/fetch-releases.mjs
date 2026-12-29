@@ -1,21 +1,26 @@
 // Fetches the latest GitHub Release for every project that has a download
 // link, and writes public/releases.json. A failure never breaks the build:
 // the page just shows the download link without version info.
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = fileURLToPath(new URL('..', import.meta.url))
-const content = readFileSync(`${root}src/content.ts`, 'utf8')
+const content = readFileSync(`${root}src/content.ts`, 'utf8').replace(/\r\n/g, '\n')
 const out = `${root}public/releases.json`
 const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || ''
 
-const blocks = content.split(/\n\s*\{\s*\n/).slice(1)
+// Extract the projects.items array block cleanly so other objects in content.ts are ignored.
+const itemsMatch = content.match(/export const projects = \{[\s\S]*?items:\s*\[([\s\S]*?)\]\s*satisfies Project\[\]/)
+const itemsSource = itemsMatch ? itemsMatch[1] : content
+
 const targets = []
-for (const block of blocks) {
-  const key = block.match(/key:\s*'([^']+)'/)?.[1]
-  const repo = block.match(/repo:\s*'https:\/\/github\.com\/([^']+)'/)?.[1]
-  const hasDownload = /download:\s*'/.test(block)
+const entryPattern = /\{[^{}]*?\bkey:\s*'([^']+)'[^{}]*?\}/g
+for (const match of itemsSource.matchAll(entryPattern)) {
+  const block = match[0]
+  const key = match[1]
+  const repo = block.match(/\brepo:\s*'https:\/\/github\.com\/([^']+)'/)?.[1]
+  const hasDownload = /\bdownload:\s*'/.test(block)
   if (key && repo && hasDownload) targets.push({ key, repo })
 }
 

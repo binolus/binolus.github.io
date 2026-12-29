@@ -1,12 +1,12 @@
-import { motion } from 'motion/react'
+import { motion, useReducedMotion } from 'motion/react'
 import type { ReactNode } from 'react'
 
-// Fade-and-rise on scroll. Wrap any block; stagger siblings with `delay`.
+// Fade-and-rise on scroll; renders immediately without travel under prefers-reduced-motion.
 export function Reveal({
   children,
   delay = 0,
   className,
-  y = 18,
+  y = 14,
   once = true,
 }: {
   children: ReactNode
@@ -15,13 +15,17 @@ export function Reveal({
   y?: number
   once?: boolean
 }) {
+  const reduced = useReducedMotion()
+  if (reduced) {
+    return <div className={className}>{children}</div>
+  }
   return (
     <motion.div
       className={className}
       initial={{ opacity: 0, y }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once, margin: '0px 0px -10% 0px' }}
-      transition={{ duration: 0.7, delay, ease: [0.22, 1, 0.36, 1] }}
+      viewport={{ once, margin: '0px 0px -8% 0px' }}
+      transition={{ duration: 0.55, delay, ease: [0.22, 1, 0.36, 1] }}
     >
       {children}
     </motion.div>
