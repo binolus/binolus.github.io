@@ -1,30 +1,24 @@
 import { Cta } from './sections/Cta'
-import { Faq } from './sections/Faq'
-import { Features } from './sections/Features'
+import { Directory } from './sections/Directory'
 import { Footer } from './sections/Footer'
-import { Hero } from './sections/Hero'
-import { Metrics } from './sections/Metrics'
 import { Nav } from './sections/Nav'
+import { Principles } from './sections/Principles'
 import { Showcase } from './sections/Showcase'
-import { Steps } from './sections/Steps'
 
 export function App() {
   return (
     <>
       <a
-        href="#konten"
-        className="sr-only z-[100] rounded-md bg-primary px-4 py-3 text-[14px] font-medium text-on-primary focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
+        href="#proyek"
+        className="sr-only z-[100] rounded-full bg-primary px-5 py-3 text-[14px] font-medium text-on-primary focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
       >
-        Lewati ke konten
+        Lewati ke daftar proyek
       </a>
       <Nav />
-      <main id="konten">
-        <Hero />
-        <Features />
+      <main>
+        <Directory />
         <Showcase />
-        <Steps />
-        <Metrics />
-        <Faq />
+        <Principles />
         <Cta />
       </main>
       <Footer />

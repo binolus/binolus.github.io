@@ -1,56 +1,63 @@
 # DESIGN.md
 
-Arah desain `binolus.loc.cc`, mengadopsi sistem desain **Raycast** dari koleksi `awesome-design-md` dengan pola interaksi dari **Open UI**.
+Arah desain `binolus.loc.cc`, mengadopsi sistem desain terang arsitektural **DJI** dari koleksi `awesome-design-md` dengan pola interaksi dari **Open UI**.
 
 ## Identitas
 
-Situs pribadi satu orang untuk kumpulan utilitas open source yang offline-first, tanpa akun, dan tanpa iklan. Nada halaman: tenang, presisi, langsung ke produk, seperti etalase launcher dan tool buatan sendiri.
+Direktori satu halaman untuk tujuh utilitas open source offline-first buatan binolus (Android, Windows, dan OpenWrt atau Linux). Nada halaman tenang, faktual, dan langsung menampilkan katalog proyek di atas lipatan.
 
-## Palet Warna (Raycast Dark Ladder)
+- **Design Read (`antislop`)**: direktori utilitas open source untuk pengguna Android, Windows, dan OpenWrt, dalam bahasa visual terang arsitektural adaptasi DJI, dial `ENERGY 2 / RHYTHM 2 / MOTION 2`.
 
-Satu mode gelap yang konsisten dari hero hingga footer. Kedalaman dibentuk oleh **surface ladder** + border hairline 1px, tanpa drop shadow berat.
+## Palet Warna (Adaptasi DJI Terang)
 
-- **Canvas**: `#07080a` (latar utama halaman)
-- **Surface**: `#0d0d0d` (kartu utama, panel command-hub, panel showcase)
-- **Surface Elevated**: `#101111` (tombol tersier, pill tab aktif, kartu sorotan)
-- **Surface Card**: `#121212` (tile ikon aplikasi, keycap, baris aktif command-hub)
-- **Hairline**: `#242728` (garis tepi 1px di semua kartu dan panel)
-- **Hairline Soft / Strong**: `rgb(255 255 255 / 0.08)` · `rgb(255 255 255 / 0.16)`
-- **Teks**: `#f4f4f6` (ink/judul), `#cdcdcd` (body), `#9c9c9d` (mute), `#6a6b6c` (ash)
-- **Aksi Utama (Primary CTA)**: Putih solid `#ffffff` dengan teks hitam `#000000` (pressed: `#e8e8e8`). Putih adalah satu-satunya warna CTA utama.
-- **Hero Stripe Accent**: Pita gradasi merah diagonal (`#ff5757` -> `#a1131a`) hanya muncul sekali di bagian atas hero.
-- **Aksen Kategori** (hanya di tile ikon proyek & indikator status, bukan di tombol/chrome):
-  - Yellow `#ffc533` · Blue `#57c1ff` · Green `#59d499` · Red `#ff6161`
+Seluruh pasangan teks dan latar memenuhi kontras minimum WCAG AA (4,5:1 untuk teks normal, 3:1 untuk teks besar).
+
+- **Canvas**: `#ffffff` (latar utama halaman)
+- **Surface**: `#f6f8f9` (kartu proyek, blok prinsip, bidang input, panel penutup)
+- **Surface Alt**: `#eef2f6` (panggung tangkapan layar dan jalur tab bersegmen)
+- **Surface Hover**: `#edf1f5` (keadaan hover kartu proyek)
+- **Line / Line Strong**: `#e4e7ec` dan `#cfd5dd` (garis batas 1px)
+- **Teks**: `#181a1c` (judul dan teks utama), `#525860` (isi deskripsi, kontras 7,1:1 di `#ffffff`), `#5f6670` (metadata sekunder, kontras 5,7:1 di `#ffffff`)
+- **Aksi Utama**: biru rekayasa `#0060ef` (hover `#004ec4`, teks `#ffffff`, kontras 5,1:1)
+- **Tautan Aktif**: `#0055d4` (kontras 6,3:1 di `#ffffff`)
+- **Footer Gelap**: latar `#1c1e21`, garis `#32363c`, teks utama `#f4f5f7`, tautan `#c2c7cf`
 
 ## Tipografi
 
-Menggunakan variable font sans yang di-host sendiri di `app/public/fonts/google-sans-var.woff2` (tanpa request ke server pihak ketiga), dengan `font-feature-settings: "calt", "kern", "liga", "ss03"`.
+Menggunakan satu keluarga font variabel lokal (`app/public/fonts/google-sans-var.woff2`) tanpa permintaan ke server pihak ketiga. Angka versi dan tanggal rilis memakai `tabular-nums` tanpa font monospace tambahan.
 
-- Display Hero: `40px` -> `64px`, weight `600`, line-height `1.08`, tracking `-0.025em`
-- Judul Bagian: `30px` -> `44px`, weight `500`, line-height `1.15`
-- Judul Kartu: `18px` -> `20px`, weight `500`, line-height `1.35`
-- Teks Isi: `14px` -> `16px`, weight `400`, line-height `1.6`
-- Metadata / Keycap: `12px` -> `13px`, tabular-nums
+- Tajuk utama (`h1`): `36px` sampai `52px`, weight `600`, line-height `1.06`, tracking `-0.03em`
+- Wordmark navigasi: `18px`, weight `600`, tracking `-0.02em`
+- Judul bagian (`h2`): `28px` sampai `38px`, weight `600`, line-height `1.15`, tracking `-0.025em`
+- Isi dan judul kartu (`h3`, paragraf): `16px` (weight `600` untuk judul kartu, `400` untuk deskripsi)
+- Kontrol dan metadata (navigasi, tombol, input, platform, tanggal rilis): `14px`
 
 ## Bentuk & Radius
 
-- `xs`: `4px` (keycap, badge kecil)
-- `sm`: `6px` (baris command-hub, chip)
-- `md`: `8px` (tombol standar, tile ikon aplikasi, kartu proyek tambahan)
-- `lg`: `10px` (kartu proyek utama, panel FAQ)
-- `xl`: `16px` (wadah command-hub hero, panel showcase screenshot)
-- `full`: `9999px` (pill tab, titik status)
+- `rounded-full` (`9999px`): tombol aksi utama dan tombol outline (khas DJI)
+- `rounded-lg` (`8px`): kartu proyek, input pencarian, jalur tab bersegmen, panggung tangkapan layar, blok prinsip
+- `rounded-md` (`6px`): item aktif di dalam jalur tab bersegmen
+
+## Alasan Keputusan Utama (`antislop` R-31)
+
+- **Latar terang adaptasi DJI**: tiga dari empat tangkapan layar aplikasi (LibreCAN, Catat Sehat, Yahya Drive) memakai antarmuka terang beraksen biru sehingga menyatu di atas panggung terang; EV Speed yang gelap justru menjadi kontras yang jelas.
+- **Footer arang gelap (`#1c1e21`)**: memberi kontras tegas yang menandai akhir halaman dan memisahkan tautan sekunder dari konten utama.
+- **Satu keluarga font lokal**: menjaga pemuatan tetap cepat dan bebas pelacak pihak ketiga, sementara `tabular-nums` merapikan angka rilis.
+- **Direktori langsung di atas lipatan**: menghapus duplikasi antara etalase hero dan grid proyek agar pengunjung bisa langsung mencari, menyaring, dan mengunduh.
+- **Prinsip digabung dengan informasi FAQ**: seluruh fakta privasi, instalasi APK, status iPhone, dan kompatibilitas LibreCAN langsung terbaca tanpa klik akordeon.
+- **Kartu tanpa chip kategori dan tanpa eyebrow kicker**: mengurangi kebisingan visual supaya nama proyek, platform, versi rilis, dan tombol Unduh langsung menonjol.
+- **Gerakan terbatas (`MOTION 2`)**: animasi hanya dipakai untuk perpindahan indikator filter/tab, peralihan tangkapan layar, dan kemunculan ringan saat gulir; semuanya berhenti pada `prefers-reduced-motion`.
 
 ## Interaksi (Referensi Open UI)
 
-- **Hero Command Hub** (`1010964595` Family Fluid Tab Switch · `1188853640` Perplexity Tab Switcher): Daftar 5 proyek utama interaktif dengan pintasan keyboard (`1`–`5` / panah), indikator baris aktif dengan spring physics, dan panel detail langsung yang berganti halus.
-- **Showcase Tampilan** (`1188853640` Perplexity Tab Switcher · `3325970406` Ferrari Luce Multigraph Tabs): Segmented pill switcher dengan spring indicator, tinggi panel konsisten tanpa layout jump, dan dukungan keyboard penuh.
-- **Akordeon FAQ & Sheet Mobile** (`3474951791` Skiper UI Accordion · `1317709420` Amie Menu Sheet): Ekspansi vertikal halus, rotasi ikon `+`, backdrop klik-luar untuk sheet mobile, serta pengembalian fokus ke tombol pembuka saat `Escape`.
-- **Reduced Motion**: Semua animasi motion, spring, dan count-up menghormati `prefers-reduced-motion` (transisi instan tanpa overshoot).
+- **Menu Ponsel** (`1487118317` Circle Menu Dropdown Morph): tombol menu membuka `<dialog>` native (`closedby="any"`) dengan kemunculan tautan berurutan singkat dan pengembalian fokus otomatis saat ditutup.
+- **Pencarian dan Filter Platform** (`1130451690` Globetrotter Search, `1855533807` Airbnb Search Tab): kotak pencarian langsung (pintasan `/` dan tombol bersihkan) dipadukan dengan tab bersegmen berindikator spring.
+- **Grid Proyek Terpadu** (`1471171147` Detail Tab Switch Morph): peralihan filter halus dan state kosong yang jelas dengan tombol reset.
+- **Etalase dan Lightbox** (`1934107458` Zomato Image Preview Slider): panggung tangkapan layar bertinggi tetap (tanpa loncatan tata letak) yang membuka `<dialog>` native saat gambar diklik, lengkap dengan tombol Sebelumnya, Berikutnya, dan dukungan panah keyboard.
 
 ## Aturan Tetap
 
-- Tanpa karakter em dash di teks apa pun. Pakai titik, koma, titik dua, atau "·".
+- Tanpa karakter em dash di teks apa pun. Gunakan titik, koma, titik dua, tanda kurung, atau titik tengah.
 - Target sentuh minimal `44px` (`h-11`, `min-h-11`, `size-11`).
-- Semua aset (font, screenshot, ikon) di-host sendiri di `binolus.loc.cc`.
-- Copy bahasa Indonesia datar, jelas, dan faktual.
+- Semua aset (font, tangkapan layar, favicon) di-host sendiri di `binolus.loc.cc`.
+- Copy Bahasa Indonesia polos, kalimat aktif pendek, dan sentence case untuk judul, label, serta tombol.
