@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://binolus.loc.cc/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -25,5 +25,65 @@
       <image:loc>https://binolus.loc.cc/shots/yahya-drive-1.webp</image:loc>
       <image:title>Yahya Drive · Telegram Cloud Drive Portabel di Windows</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://binolus.loc.cc/bino-morphe-patch/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://binolus.loc.cc/LibreCAN/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://binolus.loc.cc/LibreCAN/screenshots/02-monitor-safety.png</image:loc>
+      <image:title>LibreCAN · Monitor dan Proteksi Charger EV Huawei</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://binolus.loc.cc/catat-sehat/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://binolus.loc.cc/catat-sehat/screenshots/01_beranda.png</image:loc>
+      <image:title>Beranda Catat Sehat</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://binolus.loc.cc/catat-sehat/roadmap.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://binolus.loc.cc/ev-speed/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://binolus.loc.cc/ev-speed/screenshots/01_cockpit.png</image:loc>
+      <image:title>Cockpit Speedometer GPS EV Speed</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://binolus.loc.cc/yahya-drive/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://binolus.loc.cc/Midea-AC-monitor/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://binolus.loc.cc/PocketTube/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
