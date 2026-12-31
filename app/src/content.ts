@@ -68,7 +68,7 @@ export const directory = {
     {
       key: 'catat-sehat',
       name: 'Catat Sehat',
-      platform: 'Android · Flutter',
+      platform: 'Android · Kotlin · Jetpack Compose',
       platformGroup: 'android',
       description:
         'Pencatatan kesehatan pribadi offline untuk tekanan darah, gula darah, kolesterol, pengingat obat, ekspor PDF dokter, dan cadangan terenkripsi.',
